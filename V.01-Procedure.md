@@ -22,6 +22,7 @@ Pour chaque élément de *ligne* : TYPE conforme ? **(int)**
 > **[Pour prochaine version]**
 
 Regarder des programmes déjà existants pour s'en inspirer --> comprendre les différentes étapes
+
 Comment vérifient-ils les règles ? 
 Comment présentent-ils la grille ? 
 Style d'affichage ?
