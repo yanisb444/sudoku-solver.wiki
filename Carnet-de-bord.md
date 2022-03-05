@@ -1,4 +1,5 @@
-### LUN. 28 févr.
+# V0.1 PROCEDURE
+### LUN. 28 févr. 
 Ecriture des deux premières fonctions : *Gestion de l'entrée utilisateur*
 
 > **[Sans aide]**
