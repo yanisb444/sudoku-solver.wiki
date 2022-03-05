@@ -45,10 +45,14 @@ Comparaison avec versions existantes : *Découverte du module NumPy*
 
 >**[Difficultés rencontrées]**
 
+`import numpy as np` **`line 1`**
 - Comprendre le fonctionnement du module **NumPy** 
 
-`class GrilleSudoku:` **`line 3`**
-- Rappel methodo class (parametres)
+`def __init__(self, grille, tailleGrille):` **`line 4`**
+- Rappel methodo class (parametres) : utilisé pour simplifier l'organisation des fonctions
+
+`lines = puzzle_str.replace(' ', '').replace('\n', '')` **`line 22`**
+- TypeError : replace function works only for int() type
 
 > **[Pour prochaine version]**
 
