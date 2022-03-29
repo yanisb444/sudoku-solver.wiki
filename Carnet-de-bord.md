@@ -60,3 +60,20 @@ Comprendre comment résoudre la grille --> la parcourir avec des boucles ?
 Fonctions récursives dans la classe ?
 
 Aborder l'affichage utilisateur --> besoin d'un menu ?
+
+
+# V0.1 PROCEDURE
+### MAR. 29 Mars
+Début du système de résolution : *Fonctions de reconnaissance de présence d'un entier*
+
+> **[Sources]**
+
+1. TutorialPoints : [voir ici](https://www.tutorialspoint.com/Sudoku-Solving-algorithms)
+
+Utilisation des algorithmes de base : Retranscription en Python
+`IsPresentInRow()`; `IsPresentInCol()`; `IsPresentInGrid()`
+
+> **[Pour prochaine version]**
+
+* Continuer système de résolution
+* À la fin : entrée grille utilisateur
