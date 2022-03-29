@@ -62,7 +62,7 @@ Fonctions récursives dans la classe ?
 Aborder l'affichage utilisateur --> besoin d'un menu ?
 
 
-# V0.1 PROCEDURE
+# V0.3 PROCEDURE
 ### MAR. 29 Mars
 Début du système de résolution : *Fonctions de reconnaissance de présence d'un entier*
 
